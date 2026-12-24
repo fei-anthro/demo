@@ -21,106 +21,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "layout": [
-        2,
-        4
-      ],
-      "children": [
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "heading-one",
-              "children": [
-                {
-                  "text": "What Is Play? How Does Play Happen?"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "\n"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "From childhood make-believe and theatre to sports and market speculation, play takes many forms. It can entertain and offer a break from everyday routines. It can also give us a way to explore possibilities: we try out roles, test limits, follow rules, bend them, or imagine a different world for a while."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "We play with real objects and abstract ideas, with friends, loved ones, and strangers. We play alone, together, and sometimes across species. Play is often described as practice—a way to develop physical skills, learn social cues, or meet the unexpected in a relatively safe setting. These ideas offer a functionalist understandings of play. However they do little in showing us, how does play actually happen? "
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "\n"
-                }
-              ]
-            },
-            {
-              "type": "image",
-              "url": "https://www.greyroom.org/directus/media/thumbnails/fig-02-nature-of-play-film-3.jpg?w=800&h=600&c=false",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "Unedited footage shot for The Nature of Play: Part 1, River Otters, dir. Gregory Bateson and Weldon Kees, 1954. Otters playing with a reel of film."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "heading-one",
-      "children": [
-        {
           "textSize": "heading-one",
           "text": "What Is Play? How Does Play Happen?"
         }
@@ -130,6 +30,7 @@
       "type": "paragraph",
       "children": [
         {
+          "textSize": "heading-one",
           "text": ""
         }
       ]
@@ -151,6 +52,55 @@
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n"
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://www.greyroom.org/directus/media/thumbnails/fig-02-nature-of-play-film-3.jpg?w=800&h=600&c=false",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "caption": ""
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "  "
+        },
+        {
+          "text": "Unedited footage shot for The Nature of Play: Part 1, River Otters, dir. Gregory Bateson and Weldon Kees, 1954. Otters playing with a reel of film.",
+          "italic": true
+        }
+      ],
+      "align": "center"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "",
+          "italic": true
+        }
+      ],
+      "align": "center"
+    },
+    {
       "type": "heading-two",
       "children": [
         {
@@ -163,7 +113,15 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "“Play” is a useful idea partly because it is hard to pin down. No single activity is always play. Chasing can be a game, a hunt, or an attempt to escape. Wrestling can be play or a serious fight. Many of us have had the experience where we genuinely find a friendly tease that can be an insult otherwise funny. The same action can mean different things depending on who is doing it, what came before, and how the other participants respond. "
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "“Play” is a useful idea partly because it is hard to pin down. Similar set of activity, such as chasing, can either be a game or a battle of hunter and prey. The same can be said of many other behaviours. This is shared across both animals and humans. Humans also play verbally. For instance, many of us have had the experience where we genuinely find a friendly tease that can be an insult otherwise funny. The same action can mean different things depending on who is doing it, what came before, and how the other participants respond. "
         },
         {
           "text": "Biologist and anthropologist Gregory Bateson offers a way to think about this uncertainty",
@@ -209,6 +167,16 @@
         {
           "textSize": "heading-one",
           "text": "Looking at play through a multi-species lens"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "left",
+      "children": [
+        {
+          "textSize": "heading-one",
+          "text": ""
         }
       ]
     },
@@ -288,52 +256,7 @@
           "link": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits"
         },
         {
-          "text": ", set a five formal criteria of play, meant to let researchers decide, rigorously, whether a given behavior counts as play rather than just being labeled that loosely: (adjust fonts)"
-        }
-      ]
-    },
-    {
-      "type": "numbered-list",
-      "children": [
-        {
-          "type": "list-item",
-          "children": [
-            {
-              "text": "The behavior is not fully functional in the context in which it appears — it doesn’t contribute directly to survival in that moment (e.g., play-fighting isn’t real fighting)."
-            }
-          ]
-        },
-        {
-          "type": "list-item",
-          "children": [
-            {
-              "text": "It’s spontaneous, voluntary, intentional, pleasurable, or otherwise rewarding to the animal, rather than forced."
-            }
-          ]
-        },
-        {
-          "type": "list-item",
-          "children": [
-            {
-              "text": "It’s structurally or temporally different from the “serious” version of the behavior — incomplete, exaggerated, awkward, or occurring earlier in life than the functional version would (precocious)."
-            }
-          ]
-        },
-        {
-          "type": "list-item",
-          "children": [
-            {
-              "text": "It’s repeated, but not in a rigid, identical way each time — there’s variation."
-            }
-          ]
-        },
-        {
-          "type": "list-item",
-          "children": [
-            {
-              "text": "It happens when the animal is relaxed, healthy, well-fed, and not under stress — “surplus resource” conditions, not survival pressure."
-            }
-          ]
+          "text": ", sets a five formal criteria of play. This is meant to let researchers decide, rigorously, whether a given behavior counts as play rather than just being labeled that loosely: (adjust fonts)"
         }
       ]
     },
@@ -341,7 +264,63 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Overall, play is widespread among mammals, but it does not look the same everywhere. A young animal may chase, tumble, or spar with a companion; another may manipulate an object or repeat a movement alone. Researchers study play in many species to ask what it makes possible: practice, learning, flexibility, social connection, or simply an enjoyable activity in the present. There may be no single answer that applies to every animal or every kind of play."
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "1. The behavior is not fully functional in the context in which it appears — it doesn’t contribute directly to survival in that moment (e.g., play-fighting isn’t real fighting)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "2. It’s spontaneous, voluntary, intentional, pleasurable, or otherwise rewarding to the animal, rather than forced."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "3. It’s structurally or temporally different from the “serious” version of the behavior — incomplete, exaggerated, awkward, or occurring earlier in life than the functional version would (precocious)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "4. It’s repeated, but not in a rigid, identical way each time — there’s variation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "5. It happens when the animal is relaxed, healthy, well-fed, and not under stress — “surplus resource” conditions, not survival pressure."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Overall, play is widespread among mammals, but it does not look the same everywhere. It can happen alone or with others. A young animal may chase, tumble, or spar with a companion; another may manipulate an object or repeat a movement alone. Researchers study play in many species to ask what it makes possible: practice, learning, flexibility, social connection, or simply an enjoyable activity in the present. There may be no single answer that applies to every animal or every kind of play."
         }
       ]
     },
@@ -417,8 +396,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "bold": true
+          "text": ""
         }
       ]
     },
@@ -426,7 +404,15 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "It is only recently that we have come to see animals as creatures of sentience and feeling, kin to us in ways Descartes could not allow when he cast them as unfeeling machines, mere automata without \"soul\" as inner life. "
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "It is only recently that we have come to see animals as creatures of sentience and feeling, and to treat that feeling as morally significant. For much of the history of European philosophy, moral status was tied to reason. Animals could feel but since they could not reason, they were fundamentally of a lesser category to humans. Aristotle granted animals a \"sensitive soul\" capable of perception and appetite, but he reserved the rational soul for humans alone, placing animals lower in a natural hierarchy. Their capacity to feel was acknowledged but counted for little. Medieval Christian theology deepened this divide: following Aquinas, animals were seen as existing for human use, lacking the immortal soul that gave human life its moral weight. By the seventeenth century, the new mechanical philosophy pushed this hierarchy to its extreme. Descartes casted them as mere automata without \"soul\" or inner life. Their sufferings do not matter as they do not have souls."
         }
       ]
     },
@@ -471,7 +457,8 @@
       "children": [
         {
           "text": "Jacques de Vaucanson's androids. The Flute Player and the Duck. Vaucanson was deeply inspired by René Descartes's \"bêtes-machines\" idea",
-          "textSize": "small"
+          "textSize": "small",
+          "italic": true
         }
       ],
       "align": "center"
@@ -572,7 +559,8 @@
       "children": [
         {
           "text": "Part of All my relations showcase by Autumn Whiteway, 2019, digital art. A bear eating berries evokes the relationships between Turtle Island’s creatures and the land that sustains them",
-          "textSize": "small"
+          "textSize": "small",
+          "italic": true
         }
       ],
       "align": "center"
@@ -621,7 +609,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "What might change if we treated playfulness—not as the essence of sentience, or a replacement for reason, but as one important way living beings explore and respond to the world? Play does not make every creature alike. It invites us to consider what some creatures may share, and how they encounter a world that is not exclusively human."
+          "text": "What might change if we treated playfulness—not as the essence of sentience, or a replacement for reason, but as one important way living beings explore and respond to the world? Thinking through play invites us to consider a framework of how biological life encounter the world, that is not exclusively human. "
         }
       ]
     },
@@ -688,7 +676,7 @@
   "created_at": "2026-10-02T16:42:26.714Z",
   "created_by": "fei-anthro",
   "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
-  "updated_at": "2026-12-24T23:30:37.316Z",
+  "updated_at": "2026-12-24T23:49:32.454Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
     "enabled": false,
