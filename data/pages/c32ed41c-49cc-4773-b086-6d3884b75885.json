@@ -4,8 +4,133 @@
       "type": "heading-one",
       "children": [
         {
-          "text": "What Is Play? How Does Play Happen?",
+          "text": "",
           "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "layout": [
+        2,
+        4
+      ],
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading-one",
+              "children": [
+                {
+                  "text": "What Is Play? How Does Play Happen?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "From childhood make-believe and theatre to sports and market speculation, play takes many forms. It can entertain and offer a break from everyday routines. It can also give us a way to explore possibilities: we try out roles, test limits, follow rules, bend them, or imagine a different world for a while."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "We play with real objects and abstract ideas, with friends, loved ones, and strangers. We play alone, together, and sometimes across species. Play is often described as practice—a way to develop physical skills, learn social cues, or meet the unexpected in a relatively safe setting. These ideas offer a functionalist understandings of play. However they do little in showing us, how does play actually happen? "
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://www.greyroom.org/directus/media/thumbnails/fig-02-nature-of-play-film-3.jpg?w=800&h=600&c=false",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Unedited footage shot for The Nature of Play: Part 1, River Otters, dir. Gregory Bateson and Weldon Kees, 1954. Otters playing with a reel of film."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-one",
+      "children": [
+        {
+          "textSize": "heading-one",
+          "text": "What Is Play? How Does Play Happen?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -61,27 +186,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "image",
-      "url": "https://www.greyroom.org/directus/media/thumbnails/fig-02-nature-of-play-film-3.jpg?w=800&h=600&c=false",
-      "caption": "Unedited footage shot for The Nature of Play: Part 1, River Otters, dir. Gregory Bateson and Weldon Kees, 1954. Frame enlargements of otters playing with a reel of film thrown into the enclosure by the filmmakers. Bateson Collection at the Don D. Jackson Archive, University of Louisiana at Monroe. Reproduced with permission of the Bateson Idea Group.  Grey Room 66 Download PDF MIT Press Citation  Filed under media",
-      "children": [
-        {
-          "text": ""
-        }
-      ],
-      "scale": 66,
-      "align": "center"
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Unedited footage shot for The Nature of Play: Part 1, River Otters, dir. Gregory Bateson and Weldon Kees, 1954. Otters playing with a reel of film.",
+          "text": "",
           "textSize": "small"
         }
       ],
@@ -583,7 +688,7 @@
   "created_at": "2026-10-02T16:42:26.714Z",
   "created_by": "fei-anthro",
   "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
-  "updated_at": "2026-11-09T23:15:40.932Z",
+  "updated_at": "2026-12-24T23:30:37.316Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
     "enabled": false,
