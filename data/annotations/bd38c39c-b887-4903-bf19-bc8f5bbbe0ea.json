@@ -1,5 +1,167 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The chimpanzee and baboon engage in reciprocal forelimb play. The baboon initiates play biting."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Forelimb play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Baboon-initiated behaviour"
+        }
+      ],
+      "uuid": "f97d5daa-1fbc-4577-a11c-6517db8619dd"
+    },
+    {
+      "start_time": 6,
+      "end_time": 9,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The baboon escalates the intensity of play through biting and pinching the chimpanzee’s hair."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play escalation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Hair pinching"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Baboon-initiated behaviour"
+        }
+      ],
+      "uuid": "c46df063-5ca5-4366-ac42-a2d89d06aaf6"
+    },
+    {
+      "start_time": 13,
+      "end_time": 18,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The chimpanzee reciprocates the baboon’s play behaviour with a comparable level of intensity."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity matching"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Chimpanzee response"
+        }
+      ],
+      "uuid": "b3b42f35-a92a-427a-854e-88b9ad9b961d"
+    },
+    {
+      "start_time": 19,
+      "end_time": 21,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The chimpanzee physically manoeuvres the baboon towards the ground during play."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Rough-and-tumble play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Physical manipulation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Grounding"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Chimpanzee-initiated behaviour"
+        }
+      ],
+      "uuid": "cbe21cf2-e9d2-4f7f-a4b6-ad4202797993"
+    },
+    {
+      "start_time": 23,
+      "end_time": 25,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The baboon attempts to disengage by walking away. The chimpanzee attempts to prevent its departure, and play continues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Attempted disengagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play retention"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Chimpanzee-initiated behaviour"
+        }
+      ],
+      "uuid": "e555c32d-f273-4143-9a95-38e9fbb52ede"
+    }
+  ],
   "set": "Default",
   "event_id": "970fd1c0-a972-47ff-810d-e3901aecbac8",
   "source_id": "299c7b5a-766a-42d4-86de-c3594643dccf"
