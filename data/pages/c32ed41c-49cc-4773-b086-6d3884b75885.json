@@ -250,6 +250,14 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Animal play remains one of the most intriguing mysteries in animal behaviour. Play often appears to serve no immediate survival purpose, despite consuming energy and exposing animals to potential injury. Animal behaviourists have proposed that play helps develop physical skills, strengthen social bonds and prepare animals for unexpected situations. What makes play particularly fascinating is its ability to transform seemingly aggressive behaviours, such as biting, chasing and wrestling, into cooperative social interactions. Interspecies play adds another layer of complexity, raising questions about how animals with different behavioural repertoires communicate playful intentions,."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -422,6 +430,22 @@
     },
     {
       "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
       "children": [
         {
           "text": ""
@@ -746,7 +770,7 @@
   "created_at": "2026-10-02T16:42:26.714Z",
   "created_by": "fei-anthro",
   "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
-  "updated_at": "2026-12-25T00:48:55.608Z",
+  "updated_at": "2026-12-25T00:54:20.105Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
     "enabled": false,
