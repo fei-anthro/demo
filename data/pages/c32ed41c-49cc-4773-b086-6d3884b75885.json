@@ -1,18 +1,10 @@
 {
   "content": [
     {
-      "type": "heading-one",
+      "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "textSize": "heading-one"
-        }
-      ]
-    },
-    {
-      "type": "horizontal-separator",
-      "children": [
-        {
+          "textSize": "heading-one",
           "text": ""
         }
       ]
@@ -91,21 +83,36 @@
       "align": "center"
     },
     {
-      "type": "paragraph",
+      "type": "heading-two",
       "children": [
         {
           "text": "",
-          "italic": true
+          "textSize": "heading-one"
         }
-      ],
-      "align": "center"
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     },
     {
       "type": "heading-two",
       "children": [
         {
-          "text": "The ambiguity of play",
-          "textSize": "heading-one"
+          "textSize": "heading-one",
+          "text": "The ambiguity of play"
         }
       ]
     },
@@ -144,19 +151,23 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "",
-          "textSize": "small"
+          "text": ""
         }
-      ],
-      "align": "center"
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     },
     {
       "type": "paragraph",
-      "align": "center",
       "children": [
         {
-          "text": "",
-          "textSize": "heading-one"
+          "text": ""
         }
       ]
     },
@@ -244,19 +255,96 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "grid",
+      "layout": [
+        6
+      ],
       "children": [
         {
-          "text": "The Genesis of Animal Play: Testing the Limits",
-          "italic": true,
-          "link": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits"
-        },
-        {
-          "text": " (2005)",
-          "link": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits"
-        },
-        {
-          "text": ", sets a five formal criteria of play. This is meant to let researchers decide, rigorously, whether a given behavior counts as play rather than just being labeled that loosely: (adjust fonts)"
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                },
+                {
+                  "type": "link",
+                  "url": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits",
+                  "children": [
+                    {
+                      "text": "The Genesis of Animal Play: Testing the Limits",
+                      "italic": true
+                    }
+                  ]
+                },
+                {
+                  "text": ""
+                },
+                {
+                  "type": "link",
+                  "url": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits",
+                  "children": [
+                    {
+                      "text": " (2005)"
+                    }
+                  ]
+                },
+                {
+                  "text": ", sets a five formal criteria of play. This is meant to let researchers decide, rigorously, whether a given behavior counts as play rather than just being labeled that loosely: (adjust fonts)"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "1. The behavior is not fully functional in the context in which it appears — it doesn’t contribute directly to survival in that moment (e.g., play-fighting isn’t real fighting)."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "2. It’s spontaneous, voluntary, intentional, pleasurable, or otherwise rewarding to the animal, rather than forced."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "3. It’s structurally or temporally different from the “serious” version of the behavior — incomplete, exaggerated, awkward, or occurring earlier in life than the functional version would (precocious)."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "4. It’s repeated, but not in a rigid, identical way each time — there’s variation."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "5. It happens when the animal is relaxed, healthy, well-fed, and not under stress — “surplus resource” conditions, not survival pressure."
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -272,39 +360,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "1. The behavior is not fully functional in the context in which it appears — it doesn’t contribute directly to survival in that moment (e.g., play-fighting isn’t real fighting)."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "2. It’s spontaneous, voluntary, intentional, pleasurable, or otherwise rewarding to the animal, rather than forced."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "3. It’s structurally or temporally different from the “serious” version of the behavior — incomplete, exaggerated, awkward, or occurring earlier in life than the functional version would (precocious)."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "4. It’s repeated, but not in a rigid, identical way each time — there’s variation."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "5. It happens when the animal is relaxed, healthy, well-fed, and not under stress — “surplus resource” conditions, not survival pressure."
+          "text": ""
         }
       ]
     },
@@ -443,7 +499,7 @@
     {
       "type": "image",
       "url": "https://historyofinformation.com/images/Screen_Shot_2019-01-16_at_5.33.47_PM.png",
-      "caption": "Jacques de Vaucanson's androids. The Flute Player and the Duck. ",
+      "caption": "",
       "children": [
         {
           "text": ""
@@ -676,7 +732,7 @@
   "created_at": "2026-10-02T16:42:26.714Z",
   "created_by": "fei-anthro",
   "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
-  "updated_at": "2026-12-24T23:49:32.454Z",
+  "updated_at": "2026-12-25T00:46:29.332Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
     "enabled": false,
