@@ -316,7 +316,23 @@
               "type": "paragraph",
               "children": [
                 {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
                   "text": "2. It’s spontaneous, voluntary, intentional, pleasurable, or otherwise rewarding to the animal, rather than forced."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
                 }
               ]
             },
@@ -332,7 +348,23 @@
               "type": "paragraph",
               "children": [
                 {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
                   "text": "4. It’s repeated, but not in a rigid, identical way each time — there’s variation."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
                 }
               ]
             },
@@ -390,24 +422,6 @@
     },
     {
       "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "uuid": "0a65986b-293d-4d8f-a1ab-337e4319b8e7",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "start": 44,
-      "end": 615,
-      "file": "058df093-78d6-459d-a439-bd77ba3762b3",
-      "type": "event",
       "children": [
         {
           "text": ""
@@ -732,7 +746,7 @@
   "created_at": "2026-10-02T16:42:26.714Z",
   "created_by": "fei-anthro",
   "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
-  "updated_at": "2026-12-25T00:46:34.497Z",
+  "updated_at": "2026-12-25T00:48:55.608Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
     "enabled": false,
