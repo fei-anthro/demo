@@ -373,7 +373,49 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Language has been seen as the essence of human capabilities compared to animals (soul, plato, descartes), this has been reflected in ceti and seti. This is not to say learning about communication in animals is not great work (execpt for john lily's unethical research of course), good things are done through this kind of effort. But more common ground can be drawn between us and other beings using other framework..\n\n"
+          "text": "Language has been seen as the essence of human capabilities compared to other animals. Our capacity for symbolic communication has occupied a privileged position in how we understand ourselves. Terrence Deacon, in "
+        },
+        {
+          "text": "The Symbolic Species",
+          "italic": true,
+          "link": "https://anthropology.berkeley.edu/symbolic-species-co-evolution-language-and-brain"
+        },
+        {
+          "text": " (1997)",
+          "link": "https://anthropology.berkeley.edu/symbolic-species-co-evolution-language-and-brain"
+        },
+        {
+          "text": ", explores how the evolution of symbolic reference has shaped the very architecture of the human brain. Perhaps it is unsurprising, then, that our attempts to encounter other intelligences, whether through the Search for Extraterrestrial Intelligence (SETI) or the Cetacean Translation Initiative (CETI), so often begin with the search for meaningful signals. Similarly, when we think about making artificial intelligence, we started from the ideals of building conversational linguistic intelligence."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "While the study of non-human communication has yielded extraordinary insights, our preoccupation with language risks making our own distinctive capacities the measure against which other forms of intelligence are understood. What if we were to seek common ground elsewhere? Play offers a particularly compelling alternative. As Gregory Bateson observed in "
+        },
+        {
+          "text": "A Theory of Play and Fantasy",
+          "italic": true
+        },
+        {
+          "text": " (1955), play requires a remarkable capacity for metacommunication — the ability to communicate how an action is to be understood. How do two beings, without a shared language, arrive at a mutual understanding that "
+        },
+        {
+          "text": "this is play",
+          "italic": true
+        },
+        {
+          "text": "? And how might we conceptualise about our relationship to the world?\n\n"
         }
       ]
     }
@@ -387,6 +429,6 @@
   "slug": "finding-play-in-the-ocean",
   "created_at": "2026-11-03T19:22:35.289Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-26T14:53:43.310Z",
+  "updated_at": "2026-12-26T15:00:16.371Z",
   "updated_by": "fei-anthro"
 }
