@@ -178,7 +178,15 @@
             },
             {
               "type": "image",
-              "url": "https://ia600605.us.archive.org/23/items/4-p-1-a-3350/4P1A3350.jpg",
+              "url": "https://ia600605.us.archive.org/30/items/mobula-rays-2/mobula%20rays%20%282%29.jpg",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
               "children": [
                 {
                   "text": ""
@@ -556,6 +564,6 @@
   "slug": "the-fieldsite-sea-lion-colony-in-la-ventana",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-26T21:06:50.368Z",
+  "updated_at": "2026-12-26T21:07:32.829Z",
   "updated_by": "fei-anthro"
 }
