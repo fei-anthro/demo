@@ -1,5 +1,183 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 123,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A recording of whale song edited by Roger Payne, presenting cetacean vocalisations through human acoustic intervention and editorial arrangement."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Whale song"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Roger Payne"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Acoustic manipulation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human mediation"
+        }
+      ],
+      "uuid": "ef1b5e09-d763-447f-9468-f9756ece9ea7"
+    },
+    {
+      "start_time": 123,
+      "end_time": 207,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Whale song played at its original speed, revealing a striking contrast between high-pitched, squeaking tones and low, rumbling vocalisations."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Original recording speed"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Pitch variation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Acoustic diversity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Cetacean vocalisation"
+        }
+      ],
+      "uuid": "dee44cf6-ddac-485f-8439-7ae2069a2ea4"
+    },
+    {
+      "start_time": 218,
+      "end_time": 228,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The National Geographic narrator draws parallels between humpback whales and humans through their compositional and communicative capacities, particularly their ability to retain earlier songs in long-term memory and incorporate elements of them into new compositions."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal parallels"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Musical composition"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Long-term memory"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Song evolution"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Anthropomorphism"
+        }
+      ],
+      "uuid": "7da7fb5d-f970-48dc-be78-47b70906f171"
+    },
+    {
+      "start_time": 274,
+      "end_time": 302,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The narrator provides examples illustrating the humpback whale’s capacity to recall, modify and incorporate previously learned vocal patterns into new songs."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Song adaptation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Vocal learning"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Musical variation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Acoustic memory"
+        }
+      ],
+      "uuid": "e8441c65-1dac-4148-859a-9696ea2f0254"
+    },
+    {
+      "start_time": 382,
+      "end_time": 382,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The inclusion of whale song on the Voyager Golden Record reflects humanity’s desire to communicate with other forms of intelligence. The recording brings together two seemingly distant frontiers of human imagination — the deep ocean and deep space — both inhabited, in our collective imagination, by the possibility of encountering other minds."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Voyager Golden Record"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Extraterrestrial communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Deep ocean and deep space"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human imagination"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Otherness"
+        }
+      ],
+      "uuid": "46ffaf7d-94ef-4149-9aac-2e21d8a12dd1"
+    }
+  ],
   "set": "Default",
   "event_id": "e507bb66-cd0a-4e11-a2fc-d4e7ef56c183",
   "source_id": "722d05d1-9bc8-4f14-b7a6-ebd33485f197"
