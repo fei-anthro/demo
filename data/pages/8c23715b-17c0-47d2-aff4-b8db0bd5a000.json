@@ -79,78 +79,6 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "\n"
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
                   "text": "The Sea of Cortez is known to be one of the richest areas for ocean biodiversity. Whale sharks, sea lions, mobula rays, dolphins, and migrating whales all pass through these waters on a seasonal calendar of their own. Over the past two decades, this ocean calendar has attracted many ocean enthusiasts: tourists, freedivers and scuba divers. What was once a fishing economy has been steadily reorganized around encounter — swimming alongside a whale shark, snorkeling with sea lion colonies at Los Islotes, riding alongside dolphins on an “ocean safari.” "
                 }
               ]
@@ -159,7 +87,58 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "\n"
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://www.freecountrymaps.com/map/free/mexico/location/1408800545-fs8.png",
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "scale": 80
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This fieldsite sits at the center of what development economists call the blue economy: the effort to generate sustainable growth and local livelihoods from ocean resources without depleting them, a framework now attached, with varying success, to places like this one."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "",
+                  "textSize": "small"
                 }
               ]
             }
@@ -172,7 +151,8 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": ""
+                  "text": "",
+                  "textSize": "small"
                 }
               ]
             },
@@ -189,125 +169,9 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
                   "text": "Migrating mobula ray in La Ventana bay, 2026 May",
-                  "italic": true
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "This fieldsite sits at the center of what development economists call the blue economy: the effort to generate sustainable growth and local livelihoods from ocean resources without depleting them, a framework now attached, with varying success, to places like this one."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "layout": [
-        3,
-        3
-      ],
-      "children": [
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "image",
-              "url": "https://www.freecountrymaps.com/map/free/mexico/location/1408800545-fs8.png",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "image",
-              "url": "https://www.insidehook.com/wp-content/uploads/2023/07/La-Ventana-Bay.jpg?w=1200",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
+                  "italic": true,
+                  "textSize": "small"
                 }
               ]
             }
@@ -412,6 +276,16 @@
               "type": "paragraph",
               "children": [
                 {
+                  "text": "La Reina is a small rocky islet in the Sea of Cortez",
+                  "textSize": "small",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
                   "text": ""
                 }
               ]
@@ -441,7 +315,58 @@
               "type": "paragraph",
               "children": [
                 {
+                  "text": "In May 2026, I joined Freediving Academy on their excursions to La Reina, a small rocky islet off the coast of Baja California Sur, Mexico, where I filmed California sea lions ("
+                },
+                {
+                  "text": "Zalophus californianus",
+                  "italic": true
+                },
+                {
+                  "text": ") in their natural habitat. "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
                   "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "In Mexico, California sea lions are afforded special protection under national environmental legislation."
+                },
+                {
+                  "type": "link",
+                  "url": "https://www.profepa.gob.mx/innovaportal/v/8479/1/mx/rescata_la_profepa_ejemplar_de_lobo_marino_atrapado_en_redes_de_pesca_en_bahia_de_la_paz_bcs.html?utm_source=chatgpt.com",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "text": "Research by Mexican marine biologists Pelayo González, Burciaga Cifuentes and Hernández Camacho (2023) describes how young sea lions congregate in tidal pools to socialise and play while their mothers are away foraging."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The relative safety of such environments offers abundant play. What particularly interested me at La Reina was the possibility of this playfulness extending beyond the boundaries of their own species. I found myself contemplating how play might emerge as a spontaneous form of interspecies communication."
                 }
               ]
             },
@@ -458,58 +383,10 @@
               "children": [
                 {
                   "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": "La Reina is one of the boat only sea lion colonies around La Ventana. According to local guides, people have been snorkelling with sea lions as early as the 80s. Sea lions here very accustomed to human encounters. "
                 }
               ]
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -564,6 +441,6 @@
   "slug": "the-fieldsite-sea-lion-colony-in-la-ventana",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-26T21:07:32.829Z",
+  "updated_at": "2026-12-26T21:20:54.282Z",
   "updated_by": "fei-anthro"
 }
