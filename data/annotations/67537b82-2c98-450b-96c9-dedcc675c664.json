@@ -1,5 +1,113 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 34,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "An archival recording of Margaret Howe Lovatt, John C. Lilly’s research assistant, attempting to teach English to a dolphin using methods comparable to those employed in teaching language to human children. The experiment reflects an anthropocentric approach to interspecies communication."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Margaret Howe Lovatt"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Language acquisition"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal parallels"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Anthropocentrism"
+        }
+      ],
+      "uuid": "73e0ce25-e9ba-4ea3-9367-561bbe0ea46a"
+    },
+    {
+      "start_time": 35,
+      "end_time": 60,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Lovatt recounts her perception that Peter, the dolphin she named, struggled to reproduce English speech accurately. Her assessment raises questions about the privileging of human linguistic standards in evaluating non-human communicative abilities."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Vocal imitation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human linguistic standards"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Anthropocentrism"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Non-human intelligence"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Communicative limitations"
+        }
+      ],
+      "uuid": "59cced1d-cdfd-4a63-b7c1-a95afbac113f"
+    },
+    {
+      "start_time": 130,
+      "end_time": 163,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Lovatt describes the methods she employed to capture and sustain Peter’s attention during language instruction."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Attention and engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Teaching strategies"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Experimental methodology"
+        }
+      ],
+      "uuid": "34e85f1c-16c2-4e8d-b90a-ccbb5afee132"
+    }
+  ],
   "set": "Default",
   "event_id": "1ddf78a4-ae70-44c3-9fc1-ddc9ab20b7a2",
   "source_id": "bf86bd2c-c011-434a-8c7f-f496fc35657e"
