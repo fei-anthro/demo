@@ -58,10 +58,150 @@
       ]
     },
     {
+      "type": "grid",
+      "layout": [
+        3,
+        3
+      ],
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The Sea of Cortez is known to be one of the richest areas for ocean biodiversity. Whale sharks, sea lions, mobula rays, dolphins, and migrating whales all pass through these waters on a seasonal calendar of their own. Over the past two decades, this ocean calendar has attracted many ocean enthusiasts: tourists, freedivers and scuba divers. What was once a fishing economy has been steadily reorganized around encounter — swimming alongside a whale shark, snorkeling with sea lion colonies at Los Islotes, riding alongside dolphins on an “ocean safari.” "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://ia600605.us.archive.org/23/items/4-p-1-a-3350/4P1A3350.jpg",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
-          "text": "The Sea of Cortez is known to be one of the richest areas for ocean biodiversity. Whale sharks, sea lions, mobula rays, dolphins, and migrating whales all pass through these waters on a seasonal calendar of their own. Over the past two decades, this ocean calendar has attracted many ocean enthusiasts: tourists, freedivers and scuba divers. What was once a fishing economy has been steadily reorganized around encounter — swimming alongside a whale shark, snorkeling with sea lion colonies at Los Islotes, riding alongside dolphins on an “ocean safari.” "
+          "text": ""
         }
       ]
     },
@@ -275,6 +415,6 @@
   "slug": "the-fieldsite-sea-lion-colony-in-la-ventana",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-26T19:04:03.222Z",
+  "updated_at": "2026-12-26T19:57:16.860Z",
   "updated_by": "fei-anthro"
 }
