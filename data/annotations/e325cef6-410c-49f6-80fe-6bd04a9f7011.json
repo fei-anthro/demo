@@ -1,5 +1,249 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 42,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A recording of sperm whale clicks, introducing the acoustic world of cetaceans through their distinctive rhythmic vocalisations."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Cetacean vocalisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Acoustic diversity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Click patterns"
+        }
+      ],
+      "uuid": "72429e19-45eb-4a7a-972d-d3ba30d4b305"
+    },
+    {
+      "start_time": 43,
+      "end_time": 148,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "David Gruber introduces Project CETI (Cetacean Translation Initiative), positioning the endeavour to understand non-human communication as an opportunity to fundamentally reshape our relationship with the world and its inhabitants."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Project CETI"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        }
+      ],
+      "uuid": "3a4f86cb-bd4c-4a7f-8fc6-c37473dd189e"
+    },
+    {
+      "start_time": 170,
+      "end_time": 264,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Gruber emphasises listening and understanding as the guiding principles of Project CETI. This represents a significant epistemological shift from John C. Lilly’s experiments, moving away from attempts to teach other species human language towards understanding their existing communicative systems through machine learning and pattern recognition."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Anthropocentrism"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Experimental methodology"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human linguistic standards"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Machine learning"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Listening as methodology"
+        }
+      ],
+      "uuid": "377f729f-7e46-4d6c-99b9-dbe17355c490"
+    },
+    {
+      "start_time": 270,
+      "end_time": 300,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Introduction to the sperm whale listening project in Dominica, with particular attention to communication within mother–calf relationships and the social contexts in which vocalisations occur."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Cetacean vocalisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Mother–calf relationship"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Social communication"
+        }
+      ],
+      "uuid": "f01d93e9-2b97-4d8a-9be0-4f0588a6d6ae"
+    },
+    {
+      "start_time": 302,
+      "end_time": 328,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The search for syntax and temporal reference leads Gruber to speculate that evidence of sperm whales communicating about past events would constitute a major scientific discovery. This aspiration can be read through Terrence Deacon’s conceptualisation of humans as The Symbolic Species (1997), in which symbolic reference occupies a central position in human distinctiveness. Despite CETI’s methodological departure from earlier experiments, a conceptual continuity remains. The discovery of symbolic capacities in other beings is still imagined as a means of establishing the deepest possible connection between ourselves and them. Might this pursuit inadvertently reproduce the very anthropocentrism it seeks to overcome?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal parallels"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human linguistic standards"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Anthropocentrism"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Non-human intelligence"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Symbolic reasoning"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Temporal displacement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Terrence Deacon"
+        }
+      ],
+      "uuid": "6e67b5a5-145f-4fb4-ad3e-9c53ec364645"
+    },
+    {
+      "start_time": 339,
+      "end_time": 354,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Gruber suggests that sperm whales may be among the most intelligent beings on Earth. Intelligence, historically invoked as a defining feature of human exceptionalism, becomes the very quality through which the exceptional status of sperm whales is articulated. This raises an interesting paradox. In attempting to challenge human exceptionalism, we continue to privilege the very attribute through which we have traditionally distinguished ourselves from other animals."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Non-human intelligence"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal parallels"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Anthropocentrism"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human exceptionalism"
+        }
+      ],
+      "uuid": "2b758cd8-2899-417c-a409-401a48c67f0c"
+    },
+    {
+      "start_time": 360,
+      "end_time": 360,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Gruber articulates Project CETI’s broader vision of expanding the possibilities for dialogue between humans and other beings, fostering greater respect for non-human life. This is an admirable aspiration, particularly given the central role of empathy in cultivating an ecological understanding of the world. Yet an important question remains. Can we extend this empathy to beings whose intelligence, communicative capacities and ways of inhabiting the world bear little resemblance to our own?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Otherness"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Ecological empathy"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "More-than-human ethics"
+        }
+      ],
+      "uuid": "04f24d4e-07fd-4fd3-a11e-d0123752365a"
+    }
+  ],
   "set": "Default",
   "event_id": "726541a4-f039-4d56-90a8-3b10ead3a676",
   "source_id": "20e40530-c5a4-4632-9f22-7e0548057c7c"
