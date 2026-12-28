@@ -20,8 +20,8 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The fieldsite: Sea lion colony in La Ventana, Mexico, Baja",
-          "textSize": "heading-two"
+          "text": "The field-site: Sea lion colony in La Ventana, Mexico, Baja",
+          "textSize": "heading-one"
         }
       ]
     },
@@ -402,7 +402,139 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "\n"
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "What Is Play? How Does Play Happen?",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\nFrom childhood make-believe and theatre to sports and market speculation, play takes many forms. It can entertain and offer a break from everyday routines. It can also give us a way to explore possibilities: we try out roles, test limits, follow rules, bend them, or imagine a different world for a while."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "We play with real objects and abstract ideas, with friends, loved ones, and strangers. We play alone, together, and sometimes across species. Play is often described as practice—a way to develop physical skills, learn social cues, or meet the unexpected in a relatively safe setting. These ideas offer a functionalist understandings of play. However they do little in showing us, how does play actually happen? "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "layout": [
+        3,
+        3
+      ],
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading-two",
+              "children": [
+                {
+                  "text": "The ambiguity of play",
+                  "textSize": "heading-two"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "“Play” is a useful idea partly because it is hard to pin down. Similar set of activity, such as chasing, can either be a game or a battle of hunter and prey. The same can be said of many other behaviours. This is shared across both animals and humans. Humans also play verbally. For instance, many of us have had the experience where we genuinely find a friendly tease that can be an insult otherwise funny. The same action can mean different things depending on who is doing it, what came before, and how the other participants respond. "
+                },
+                {
+                  "type": "link",
+                  "url": "https://www.greyroom.org/media/files/grey66_pp110-114_batesonkees_final.pdf",
+                  "children": [
+                    {
+                      "text": "Biologist and anthropologist Gregory Bateson offers a way to think about this uncertainty"
+                    }
+                  ]
+                },
+                {
+                  "text": ". Watching monkeys play, he noticed that a playful nip could resemble a real bite in every way, yet participants of play would \"just know\". What made it different was signals -- often subtle ones -- that the action belonged to another kind of interaction. Bateson described this as a message about the message: in effect, “This is play.” The participants were not only acting; they were helping frame how their actions should be understood. That frame is not always announced in a clear or separate signal. It can emerge through timing, repetition, gesture, sound, and response. One participant makes an invitation; another accepts, ignores, or changes it. The play continues as the participants adjust to each other. In this sense, play is not just a thing an individual does. It is something participants make together."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://www.greyroom.org/directus/media/thumbnails/fig-02-nature-of-play-film-3.jpg?w=800&h=600&c=false",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Unedited footage shot for The Nature of Play: Part 1, River Otters, dir. Gregory Bateson and Weldon Kees, 1954. Otters playing with a reel of film.",
+                  "textSize": "small",
+                  "italic": true
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -419,6 +551,228 @@
       "children": [
         {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Looking at play through a multi-species lens",
+          "textSize": "heading-two"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n\nThe scientific study of animal play dates back over a century. Psychologist Karl Groos's book "
+        },
+        {
+          "type": "link",
+          "url": "https://www.nature.com/articles/058410a0",
+          "children": [
+            {
+              "text": "The Play of Animals",
+              "italic": true
+            }
+          ]
+        },
+        {
+          "text": " (Groos, 1898) proposed that play serves a developmental and evolutionary function rather than being mere frivolity. For much of the twentieth century, though, play was treated as a marginal topic, too hard to define and too easily anthropomorphized for serious study. That began to change in the 1960s and 70s, when field primatologists like Jane Goodall, observing wild chimpanzees at Gombe, documented play-panting, tickling, and social play in rich naturalistic detail, l suggesting deep continuities between animal and human behavior. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "970fd1c0-a972-47ff-810d-e3901aecbac8",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\nAnimal play remains one of the most intriguing mysteries in animal behaviour. Play often appears to serve no immediate survival purpose, despite consuming energy and exposing animals to potential injury. Animal behaviourists have proposed that play helps develop physical skills, strengthen social bonds and prepare animals for unexpected situations. What makes play particularly fascinating is its ability to transform seemingly aggressive behaviours, such as biting, chasing and wrestling, into cooperative social interactions. Interspecies play adds another layer of complexity, raising questions about how animals with different behavioural repertoires communicate playful intentions,."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n"
+        },
+        {
+          "type": "link",
+          "url": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits",
+          "children": [
+            {
+              "text": "The Genesis of Animal Play: Testing the Limits",
+              "italic": true
+            }
+          ]
+        },
+        {
+          "text": ""
+        },
+        {
+          "type": "link",
+          "url": "https://direct.mit.edu/books/oa-monograph/4951/The-Genesis-of-Animal-PlayTesting-the-Limits",
+          "children": [
+            {
+              "text": " (2005)"
+            }
+          ]
+        },
+        {
+          "text": ", sets a five formal criteria of play. This is meant to let researchers decide, rigorously, whether a given behavior counts as play rather than just being labeled that loosely:  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "1. The behavior is not fully functional in the context in which it appears — it doesn’t contribute directly to survival in that moment (e.g., play-fighting isn’t real fighting)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "2. It’s spontaneous, voluntary, intentional, pleasurable, or otherwise rewarding to the animal, rather than forced."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "3. It’s structurally or temporally different from the “serious” version of the behavior — incomplete, exaggerated, awkward, or occurring earlier in life than the functional version would (precocious)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "4. It’s repeated, but not in a rigid, identical way each time — there’s variation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n5. It happens when the animal is relaxed, healthy, well-fed, and not under stress — “surplus resource” conditions, not survival pressure."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Overall, play is widespread among mammals, but it does not look the same everywhere. Similar to play in humans, play in animals  can happen alone or with others: chase, tumble, or spar with a companion, manipulating an object or repeating a movement alone. Researchers study play in many species to ask what it makes possible: practice, learning, flexibility, social connection, or simply an enjoyable activity in the present. There may be no single answer that applies to every animal or every kind of play."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n\n"
         }
       ]
     },
@@ -440,6 +794,6 @@
   "slug": "multi-species-play-sea-lion-interactions-in",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T16:25:03.599Z",
+  "updated_at": "2026-12-28T16:36:58.445Z",
   "updated_by": "fei-anthro"
 }
