@@ -304,6 +304,22 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "This opens two interesting questions. Does the fish recognise the play? Does the sea lion play with the fish in the same way that humans play with toys? How does playing with a peer (whether a peer in your own species, or a peer in a different species, like the interspecies play example we demonstrated in the video of chimpanzee and baboon play, differ for the player(s) involved? "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Play is usually known to take place between mammals, and certain reptiles. Scientists do not recognize fish has the capacity Unlike the reciprocal flipper-biting game between the two female sea lions, there is little evidence that the fish recognise or participate in the playful frame. This raises the possibility of asymmetrical play, in which an encounter may be experienced as play by one participant and as predation by another."
+        }
+      ]
     }
   ],
   "title": "Annotating play",
@@ -314,7 +330,7 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T18:14:27.845Z",
+  "updated_at": "2026-12-28T18:20:14.765Z",
   "updated_by": "fei-anthro",
   "parent": "8c23715b-17c0-47d2-aff4-b8db0bd5a000"
 }
