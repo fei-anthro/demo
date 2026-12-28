@@ -1,5 +1,76 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 6,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A solitary sea lion pursues a school of fish in a circular motion. Her movements are agile, yet noticeably lack the sudden acceleration observed in the hunting footage from Australia. She maintains a certain distance from the fish, dispersing the school before allowing it to regroup. The circular movement bears a striking structural resemblance to that observed during hunting, although its intensity and rhythm differ. The apparent play sequence thus simultaneously resembles and departs from its ‘serious’ behavioural counterpart."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "School disruption"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity regulation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Behavioural ambiguity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies play"
+        }
+      ],
+      "uuid": "0fe22329-53c7-4f57-b577-0322fd425989"
+    },
+    {
+      "start_time": 9,
+      "end_time": 11,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sea lion appears to lose interest in the school of fish and swims away, bringing the interaction to an end."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Disengagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play termination"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies encounter"
+        }
+      ],
+      "uuid": "801973f6-28da-4563-8d26-8c11ef14f372"
+    }
+  ],
   "set": "Default",
   "event_id": "03ecf6b6-aa62-4360-aff6-23bfbb766850",
   "source_id": "9d654aa2-5ee2-47f2-b84f-832c73e9879d"
