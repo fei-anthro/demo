@@ -1,5 +1,96 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 10,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sea lion and the human freediver approach one another underwater, meeting closer to the seabed. The freediver begins a slow ascent, partly driven by the positive buoyancy of the neoprene wetsuit in salt water. The sea lion circles the freediver, accompanying them towards the surface. Although both bodies ascend together, the physical conditions governing their movements differ. While the freediver’s ascent is partly dictated by buoyancy, the sea lion appears to actively adjust her trajectory to maintain proximity to her human playmate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Bodily attunement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Buoyancy"
+        }
+      ],
+      "uuid": "15d6190b-6c95-4283-abe4-1f4364d609b1"
+    },
+    {
+      "start_time": 12,
+      "end_time": 13,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "As the freediver surfaces, the sea lion appears to lose interest and swims away. Across our encounters at La Reina, we observed a recurring pattern in which sea lions seemed to lose interest in us as we ascended, transitioning from freedivers, fully immersed and holding our breath, to snorkellers, remaining at the surface and breathing through a snorkel. At the surface, we seemed almost non-existent to the sea lions. They rarely approached us or exhibited any apparent curiosity towards our presence. Yet, upon immersion, we became objects of their attention. They would approach, observe and swim alongside us."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Disengagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play termination"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Attention and engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Exploratory behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Surfacing"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Immersion"
+        }
+      ],
+      "uuid": "f0557024-2734-4578-a5ba-43aba0d4a81d"
+    }
+  ],
   "set": "Default",
   "event_id": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6",
   "source_id": "97d7c6ec-cb47-4beb-86c8-73f85e7be635"
