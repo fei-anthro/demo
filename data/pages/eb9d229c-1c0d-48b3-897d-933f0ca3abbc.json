@@ -444,6 +444,22 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "The human remains biologically and cognitively the same individual, yet the transition from snorkelling to freediving appears to transform how the sea lion perceives and responds to them. Perhaps it is through our bodily movements, our orientation within the water and our temporary participation in the sea lion’s three-dimensional aquatic world that we become recognisable as potential playmates."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -465,7 +481,7 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T18:40:01.264Z",
+  "updated_at": "2026-12-28T18:55:02.731Z",
   "updated_by": "fei-anthro",
   "parent": "8c23715b-17c0-47d2-aff4-b8db0bd5a000"
 }
