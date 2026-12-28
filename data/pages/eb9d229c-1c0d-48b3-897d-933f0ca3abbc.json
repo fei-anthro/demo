@@ -1,0 +1,87 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "heading-one",
+          "text": "Framework of play in sea lions "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "heading-one",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Previously, we have discussed play as a form of \"meta-communication\" (Bateson, ). Here we are situating play as a form of multi-species communication. ",
+          "textSize": "small"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "small",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "small",
+          "text": "We are analysing three forms of play that we documented: sea lion playing with other sea lions, and sea lion playing with other species, schools of fish and human divers."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "heading-one",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "textSize": "heading-one",
+          "text": "Sea lion to sea lion play "
+        }
+      ]
+    }
+  ],
+  "title": "Annotating play",
+  "parent": "c32ed41c-49cc-4773-b086-6d3884b75885",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "annotating-play",
+  "created_at": "2026-12-28T10:18:27.526Z",
+  "created_by": "fei-anthro",
+  "updated_at": "2026-12-28T10:18:27.526Z",
+  "updated_by": "fei-anthro"
+}
