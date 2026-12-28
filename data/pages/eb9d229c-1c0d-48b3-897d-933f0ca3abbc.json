@@ -145,7 +145,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "In the following footage, we explore the playful encounter between a male and a female sea lion."
+          "text": "In the following footage, we explore two playful encounters, one between a male and a female sea lion, and one between two female sea lions."
         }
       ]
     },
@@ -179,6 +179,37 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "uuid": "8d9b84ab-062c-4998-9488-07f081481e45",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
     }
   ],
   "title": "Annotating play",
@@ -190,6 +221,6 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T14:39:28.463Z",
+  "updated_at": "2026-12-28T15:58:41.068Z",
   "updated_by": "fei-anthro"
 }
