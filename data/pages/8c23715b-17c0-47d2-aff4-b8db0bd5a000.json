@@ -20,23 +20,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The field-site: Sea lion colony in La Ventana, Mexico, Baja",
-          "textSize": "heading-one"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": ""
         }
       ]
@@ -786,14 +769,14 @@
       ]
     }
   ],
-  "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
+  "title": " The field-site: Sea lion colony in La Ventana, Mexico, Baja",
   "autogenerate": {
     "enabled": false,
     "type": "home"
   },
-  "slug": "multi-species-play-sea-lion-interactions-in",
+  "slug": "the-field-site-sea-lion-colony-in-la-ventan",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T19:36:32.918Z",
+  "updated_at": "2026-12-28T19:52:38.490Z",
   "updated_by": "fei-anthro"
 }
