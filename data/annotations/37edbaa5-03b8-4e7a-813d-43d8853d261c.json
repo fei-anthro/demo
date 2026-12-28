@@ -1,5 +1,282 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The smaller, female sea lion initiates physical contact with the larger male by bringing her muzzle towards his hind flippers. The female assumes the more active role in initiating the playful encounter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play initiation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Physical contact"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Sexual dimorphism"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Female-initiated behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intraspecies play"
+        }
+      ],
+      "uuid": "1de6f8b8-aea6-4b59-a30c-13f06fbd7a01"
+    },
+    {
+      "start_time": 5,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The female bites the male’s hind flippers, maintaining contact with her muzzle. The male appears unperturbed, and both individuals continue swimming slowly in circular trajectories, seemingly coordinating their movements to remain together. Circular movement emerges as a recurring feature of the sea lion play documented across this collection."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Physical contact"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        }
+      ],
+      "uuid": "74531fda-2a8b-4de3-8fad-b4f1513aa1c9"
+    },
+    {
+      "start_time": 9,
+      "end_time": 10,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The female appears to increase the intensity of her bite, eliciting a sudden jerking movement from the male’s hind flippers. This moment offers an opportunity to consider how the boundaries between play and discomfort are negotiated through bodily communication."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play escalation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity regulation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Non-verbal communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Negotiation of play boundaries"
+        }
+      ],
+      "uuid": "98efe4af-2a2e-4873-b846-c30fda3d8ff2"
+    },
+    {
+      "start_time": 11,
+      "end_time": 11,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The female releases the male’s hind flippers, and the two individuals begin to separate. The immediacy of her response suggests a possible sensitivity to her play partner’s bodily cues."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Disengagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Behavioural adjustment"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Non-verbal communication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        }
+      ],
+      "uuid": "92d11c67-96b4-45a5-8888-e541a6a6c7f7"
+    },
+    {
+      "start_time": 12,
+      "end_time": 13,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The male disengages from the interaction, bringing the play sequence to an end. The two sea lions swim in opposite directions, ascending towards the surface, presumably to breathe. The physiological demands of respiration offer a possible explanation for the interruption of play."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Disengagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play termination"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Breathing behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Male-initiated behaviour"
+        }
+      ],
+      "uuid": "0912d4f0-0706-47e7-ba31-00574c691c96"
+    },
+    {
+      "start_time": 16,
+      "end_time": 20,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The female continues her ascent towards the surface, passing in close proximity to the filmmaker. The human observer momentarily enters the spatial dynamics of the encounter."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Breathing behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies encounter"
+        }
+      ],
+      "uuid": "acb7891e-8e17-4fa3-8e0c-849e61c5ec58"
+    },
+    {
+      "start_time": 22,
+      "end_time": 24,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The female briefly surfaces to breathe, marking a pause between her underwater encounters."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Breathing behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Surfacing"
+        }
+      ],
+      "uuid": "0ae021e1-a00f-4f7f-b340-6c67efed4149"
+    },
+    {
+      "start_time": 24,
+      "end_time": 26,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The female dives back towards the filmmaker, turning her head as she surveys her surroundings. Her movement towards the human observer raises the possibility of a shift in attention from an intraspecies play partner to a potential interspecies interlocutor."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Attention and engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Exploratory behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Animal agency"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Interspecies encounter"
+        }
+      ],
+      "uuid": "b736a26d-30d7-494a-8e67-2fae86bc6772"
+    }
+  ],
   "set": "Default",
   "event_id": "8ab39237-92d0-4ea3-8326-7f623fc44fec",
   "source_id": "ad72a6b4-2598-4306-bd80-be860172fc82"
