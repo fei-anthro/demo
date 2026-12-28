@@ -86,7 +86,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This project grew out of my research in both linguistic and non-linguistic form of communication, as well as my fascination with animal play and my experiences freediving with sea lions in La Ventana, Baja California Sur, Mexico, in May 2026. During these encounters, I was struck by how curious and playful the sea lions were, both with one another and with us. I was particularly intrigued by how their interest in us seemed to change when we submerged ourselves underwater. What was it about holding our breath, diving down and moving through the water that made us interesting to them?\n"
+                  "text": "Rooted in my research interests in both linguistic and non-linguistic form of communication, this project grew out my fascination with animal play and my experiences freediving with sea lions in La Ventana, Baja California Sur, Mexico, in May 2026. During these encounters, I was struck by how curious and playful the sea lions were, both with one another and with us. I was particularly intrigued by how their interest in us seemed to change when we submerged ourselves underwater. What was it about holding our breath, diving down and moving through the water that made us interesting to them?\n"
                 }
               ]
             },
@@ -126,7 +126,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Additionally, I have also curated a story of how we have come to think of intelligence as the essence of human, and how searching for intelligence, defined by symbolic reasoning and symbolic language has penetrated endeavours to find \"others like us\" in the universe. \n"
+                  "text": "Additionally, I have also discussed how we have come to think of intelligence as the essence of human. We have treated intelligence, defined by symbolic reasoning and symbolic language, as the value of our species. The desire to search for intelligence has dominated endeavours to find \"others\" that are \"equal\" to us in the universe and in the ocean.\n"
                 }
               ]
             },
@@ -134,7 +134,23 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "My hope is that they encourage us to pay closer attention to the many ways we communicate through our bodies, movements and responses to one another, and to reconsider what we might already share with the other beings with whom we inhabit this world."
+                  "text": "My hope is that they encourage us to not  pay closer attention to the many ways we communicate through our bodies, movements and responses to one another, and to reconsider what we might already share with the other beings with whom we inhabit this world."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This project is made possible by FreeFall Academy, a local community partner in Baja, Mexico. "
                 }
               ]
             }
@@ -240,6 +256,6 @@
   "slug": "multi-species-play-sea-lion-interactions-i-2",
   "created_at": "2026-12-28T19:51:51.638Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T20:43:30.253Z",
+  "updated_at": "2026-12-28T21:17:31.005Z",
   "updated_by": "fei-anthro"
 }
