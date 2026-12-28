@@ -236,7 +236,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Freediving Academy team, filmed by Kyla McLay, May 2026, La Ventana, Baja, Mexico",
+                  "text": "FreeFall Academy team, filmed by Kyla McLay, May 2026, La Ventana, Baja, Mexico",
                   "italic": true,
                   "textSize": "small"
                 }
@@ -351,7 +351,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "Since the COVID-19 pandemic, marine wildlife encounters have grown in popularity, bringing new challenges as increasing numbers of visitors seek close encounters with animals in their natural habitats. Local stakeholders and communities are at the forefront of negotiating the ethics of these encountersDrawing on their intimate knowledge of marine life, they help establish and practise guidelines for respectful engagement, such as refraining from chasing animals, allowing them to approach on their own terms and withdrawing when they exhibit signs of avoidance. Central to these practices is the recognition that animals should have a say in whether an encounter takes place, how it unfolds and when it comes to an end."
+                  "text": "Since the COVID-19 pandemic, marine wildlife encounters have grown in popularity, bringing new challenges as increasing numbers of visitors seek close encounters with animals in their natural habitats. Local stakeholders and communities are at the forefront of negotiating the ethics of these encounters. Drawing on their intimate knowledge of marine life, they help establish and practise guidelines for respectful engagement, such as refraining from chasing animals, allowing them to approach on their own terms and withdrawing when they exhibit signs of avoidance. Central to these practices is the recognition that animals should have a say in whether an encounter takes place, how it unfolds and when it comes to an end."
                 }
               ]
             },
@@ -496,7 +496,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "In May 2026, I joined Freediving Academy on their excursions to La Reina, a small rocky islet off the coast of Baja California Sur, Mexico, where I filmed California sea lions ("
+                  "text": "In May 2026, I joined FreeFall Academy on their excursions to La Reina, a small rocky islet off the coast of Baja California Sur, Mexico, where I filmed California sea lions ("
                 },
                 {
                   "text": "Zalophus californianus",
@@ -564,46 +564,6 @@
               "children": [
                 {
                   "text": "The filming that take place in this project are conducted under the principle of not pursuing animals, waiting for them to come to humans instead of the other way around."
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
                 }
               ]
             }
@@ -1016,7 +976,7 @@
   "slug": "sea-lion-colony-in-la-ventana-mexico-baja",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T21:10:40.743Z",
+  "updated_at": "2026-12-28T21:19:42.451Z",
   "updated_by": "fei-anthro",
   "parent": "32919d9b-35ea-4061-94a8-abaa7cbe905f"
 }
