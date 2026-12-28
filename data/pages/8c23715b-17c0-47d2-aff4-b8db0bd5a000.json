@@ -382,7 +382,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "a"
+                  "text": ""
                 }
               ]
             }
@@ -433,14 +433,13 @@
     }
   ],
   "title": "The fieldsite: Sea lion colony in La Ventana, Mexico, Baja",
-  "parent": "c32ed41c-49cc-4773-b086-6d3884b75885",
   "autogenerate": {
     "enabled": false,
-    "type": "custom"
+    "type": "home"
   },
   "slug": "the-fieldsite-sea-lion-colony-in-la-ventana",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T16:19:20.310Z",
+  "updated_at": "2026-12-28T16:22:25.238Z",
   "updated_by": "fei-anthro"
 }
