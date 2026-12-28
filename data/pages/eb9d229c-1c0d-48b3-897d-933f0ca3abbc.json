@@ -536,7 +536,7 @@
       ]
     },
     {
-      "uuid": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6",
+      "uuid": "098c7f37-b2bd-4b12-9d01-94dd8260886e",
       "includes": [
         "media",
         "annotations",
@@ -545,8 +545,16 @@
       ],
       "start": 7,
       "end": 31,
-      "file": "97d7c6ec-cb47-4beb-86c8-73f85e7be635",
+      "file": "97145052-a3b7-430c-aef9-3da57b061ef7",
       "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -618,7 +626,7 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T20:34:54.956Z",
+  "updated_at": "2026-12-28T21:29:35.687Z",
   "updated_by": "fei-anthro",
   "parent": "32919d9b-35ea-4061-94a8-abaa7cbe905f"
 }
