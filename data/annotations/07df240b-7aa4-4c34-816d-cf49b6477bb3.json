@@ -1,5 +1,80 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 9,
+      "end_time": 16,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sea lions show no apparent interest in the snorkeller visible in the frame. They continue their movements without visibly orienting themselves towards or approaching the human observer."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Attention and engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Absence of engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Snorkelling"
+        }
+      ],
+      "uuid": "80682ec4-02e7-42cc-9aa6-ec68c1ee0b40"
+    },
+    {
+      "start_time": 23,
+      "end_time": 30,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sea lions swim past the filmmaker, who is also snorkelling at the surface, breathing through a snorkel. Despite their physical proximity, the sea lions display little apparent curiosity towards the filmmaker. Across our encounters, we observed that sea lions seemed considerably less interested in humans when we remained at the surface than when we were fully immersed."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Absence of engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Snorkelling"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Immersion"
+        }
+      ],
+      "uuid": "d292ed71-9e6a-4ecc-a7d6-c468f68168bf"
+    }
+  ],
   "set": "Default",
   "event_id": "098c7f37-b2bd-4b12-9d01-94dd8260886e",
   "source_id": "97145052-a3b7-430c-aef9-3da57b061ef7"
