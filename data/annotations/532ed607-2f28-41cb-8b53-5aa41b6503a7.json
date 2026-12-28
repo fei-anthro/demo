@@ -1,5 +1,191 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sea lions engage in collective hunting, targeting a school of fish. One individual launches a swift, directed attack, accelerating as she approaches the school and attempting to disrupt its formation. Her movements appear purposeful and target-oriented."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Cooperative hunting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Predatory behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Targeted pursuit"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Acceleration"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "School disruption"
+        }
+      ],
+      "uuid": "41114466-c60d-437f-9df1-21fc216ce146"
+    },
+    {
+      "start_time": 4,
+      "end_time": 17,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The sea lions coordinate their attacks from multiple angles, persistently pursuing the school of fish. Acceleration is visible even from a considerable distance, with individuals rapidly closing the gap between themselves and their prey."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Cooperative hunting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Predatory behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Targeted pursuit"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Acceleration"
+        }
+      ],
+      "uuid": "6fe34a81-9eb7-45a9-b315-cbf306038818"
+    },
+    {
+      "start_time": 22,
+      "end_time": 25,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One sea lion swims directly through the centre of the school, fragmenting the larger aggregation into several smaller groups. The sea lions pursue the dispersed fish, seemingly coordinating their movements to create feeding opportunities for individual members of the hunting group."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Cooperative hunting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "School disruption"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Targeted pursuit"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Feeding behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        }
+      ],
+      "uuid": "6a47f502-46b8-4215-bfb9-be8fc43d4e87"
+    },
+    {
+      "start_time": 25,
+      "end_time": 42,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Having seemingly taken turns attacking, the sea lions temporarily withdraw, allowing the dispersed fish to regroup. This apparent pause in pursuit may form part of a broader hunting strategy, as the sea lions subsequently converge around the school, encouraging the fish to aggregate into a more compact formation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Cooperative hunting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Behavioural adjustment"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Herding behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Hunting strategy"
+        }
+      ],
+      "uuid": "7051f22e-3a4b-4daa-a178-efe1dfffbda6"
+    },
+    {
+      "start_time": 44,
+      "end_time": 63,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A noticeable shift in the intensity and rhythm of movement occurs. The sea lion swims calmly behind and around the school of fish, following a circular trajectory without visible acceleration or attempts to capture individual fish. The absence of overt predatory behaviour during this sequence complicates the distinction between hunting, exploratory behaviour and play."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity regulation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Exploratory behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Behavioural ambiguity"
+        }
+      ],
+      "uuid": "3004df4e-7f3e-4eb2-815a-f0c5b600dcf2"
+    }
+  ],
   "set": "Default",
   "event_id": "4565b9a5-c9ed-4928-814c-e428a93d4b0e",
   "source_id": "113b67bb-15c9-4b92-97f1-02f74f4b6b4d"
