@@ -460,7 +460,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Here's a first-person POV of a sea lion curiously circulating you:"
+          "text": "Here's a first-person POV of being circulated by a sea lion:"
         }
       ]
     },
@@ -489,6 +489,54 @@
         "description"
       ],
       "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In comparison, we can see in this video the sea lions are nonchalant to a human snorkeler:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -552,7 +600,7 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T19:05:47.973Z",
+  "updated_at": "2026-12-28T19:35:31.960Z",
   "updated_by": "fei-anthro",
   "parent": "8c23715b-17c0-47d2-aff4-b8db0bd5a000"
 }
