@@ -28,6 +28,34 @@
       ]
     },
     {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "8d9b84ab-062c-4998-9488-07f081481e45"
+      },
+      "event2": {
+        "uuid": "8ab39237-92d0-4ea3-8326-7f623fc44fec"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -158,21 +186,6 @@
       ]
     },
     {
-      "uuid": "8ab39237-92d0-4ea3-8326-7f623fc44fec",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "type": "event",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "paragraph",
       "children": [
         {
@@ -181,7 +194,19 @@
       ]
     },
     {
-      "type": "paragraph",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "8ab39237-92d0-4ea3-8326-7f623fc44fec"
+      },
+      "event2": {
+        "uuid": "8d9b84ab-062c-4998-9488-07f081481e45"
+      },
+      "type": "event-comparison",
       "children": [
         {
           "text": ""
@@ -189,14 +214,7 @@
       ]
     },
     {
-      "uuid": "8d9b84ab-062c-4998-9488-07f081481e45",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "type": "event",
+      "type": "paragraph",
       "children": [
         {
           "text": ""
@@ -249,7 +267,71 @@
       "type": "paragraph",
       "children": [
         {
-          "textSize": "heading-two",
+          "text": "While play among members of the same species is widely documented, interspecies play remains a comparatively rare and understudied phenomenon. "
+        },
+        {
+          "text": "A 2023 review",
+          "link": "https://pubmed.ncbi.nlm.nih.gov/37182799/"
+        },
+        {
+          "text": " of interspecific social play identified over 200 documented instances across the animal kingdom, including encounters between species with markedly different behavioural and communicative repertoires. "
+        },
+        {
+          "type": "link",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37182799/?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        },
+        {
+          "text": "Playfulness also extends beyond social encounters. "
+        },
+        {
+          "text": "Bottlenose dolphins",
+          "link": "https://mission.cmaquarium.org/news/wild-dolphins-playing-carrying-objects/?utm_source=chatgpt.com"
+        },
+        {
+          "text": " have been observed tossing blades of seagrass into the air, while otters engage in elaborate forms of stone juggling. "
+        },
+        {
+          "type": "link",
+          "url": "https://mission.cmaquarium.org/news/wild-dolphins-playing-carrying-objects/?utm_source=chatgpt.com",
+          "children": [
+            {
+              "text": ""
+            }
+          ]
+        },
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In La Reina, we documented an intriguing episode of sea lion playing with a school of fish. In the video, the female sea lion is engaging in \"non-serious\" hunting-like movements. We compare the play footage we filmed and a publicly available hunting footage to see the similarities and distinctions between non-seriousness play and serious hunting."
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "layout": [
+        6
+      ],
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -262,10 +344,10 @@
         "description"
       ],
       "event1": {
-        "uuid": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6"
+        "uuid": "03ecf6b6-aa62-4360-aff6-23bfbb766850"
       },
       "event2": {
-        "uuid": "03ecf6b6-aa62-4360-aff6-23bfbb766850"
+        "uuid": "4565b9a5-c9ed-4928-814c-e428a93d4b0e"
       },
       "type": "event-comparison",
       "children": [
@@ -286,94 +368,28 @@
       "type": "paragraph",
       "children": [
         {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "textSize": "heading-two",
           "text": ""
         }
       ]
     },
     {
-      "type": "grid",
-      "layout": [
-        3,
-        3
+      "uuid": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
       ],
-      "children": [
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "uuid": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6",
-              "includes": [
-                "media",
-                "annotations",
-                "label",
-                "description"
-              ],
-              "type": "event",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "uuid": "4565b9a5-c9ed-4928-814c-e428a93d4b0e",
-              "includes": [
-                "media",
-                "annotations",
-                "label",
-                "description"
-              ],
-              "type": "event",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
+      "type": "event",
       "children": [
         {
           "text": ""
@@ -384,7 +400,6 @@
       "type": "paragraph",
       "children": [
         {
-          "textSize": "heading-two",
           "text": ""
         }
       ]
@@ -407,6 +422,6 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T16:05:03.472Z",
+  "updated_at": "2026-12-28T16:17:59.150Z",
   "updated_by": "fei-anthro"
 }
