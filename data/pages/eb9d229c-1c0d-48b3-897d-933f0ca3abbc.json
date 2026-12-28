@@ -158,14 +158,27 @@
       ]
     },
     {
-      "uuid": "8ab39237-92d0-4ea3-8326-7f623fc44fec",
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "includes": [
         "media",
         "annotations",
         "label",
         "description"
       ],
-      "type": "event",
+      "event1": {
+        "uuid": "8d9b84ab-062c-4998-9488-07f081481e45"
+      },
+      "event2": {
+        "uuid": "8ab39237-92d0-4ea3-8326-7f623fc44fec"
+      },
+      "type": "event-comparison",
       "children": [
         {
           "text": ""
@@ -182,21 +195,6 @@
     },
     {
       "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "uuid": "8d9b84ab-062c-4998-9488-07f081481e45",
-      "includes": [
-        "media",
-        "annotations",
-        "label",
-        "description"
-      ],
-      "type": "event",
       "children": [
         {
           "text": ""
@@ -249,7 +247,6 @@
       "type": "paragraph",
       "children": [
         {
-          "textSize": "heading-two",
           "text": ""
         }
       ]
@@ -262,7 +259,7 @@
         "description"
       ],
       "event1": {
-        "uuid": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6"
+        "uuid": "4565b9a5-c9ed-4928-814c-e428a93d4b0e"
       },
       "event2": {
         "uuid": "03ecf6b6-aa62-4360-aff6-23bfbb766850"
@@ -270,121 +267,6 @@
       "type": "event-comparison",
       "children": [
         {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "textSize": "heading-two",
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "grid",
-      "layout": [
-        3,
-        3
-      ],
-      "children": [
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "uuid": "01c8a6d4-24bf-4cdc-95ea-698e64b22bd6",
-              "includes": [
-                "media",
-                "annotations",
-                "label",
-                "description"
-              ],
-              "type": "event",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "column",
-          "children": [
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "uuid": "4565b9a5-c9ed-4928-814c-e428a93d4b0e",
-              "includes": [
-                "media",
-                "annotations",
-                "label",
-                "description"
-              ],
-              "type": "event",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            },
-            {
-              "type": "paragraph",
-              "children": [
-                {
-                  "text": ""
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "textSize": "heading-two",
           "text": ""
         }
       ]
@@ -406,7 +288,7 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T16:24:17.452Z",
+  "updated_at": "2026-12-28T17:53:36.414Z",
   "updated_by": "fei-anthro",
   "parent": "8c23715b-17c0-47d2-aff4-b8db0bd5a000"
 }
