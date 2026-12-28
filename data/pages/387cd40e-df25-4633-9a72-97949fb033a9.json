@@ -1,0 +1,219 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "left"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "left"
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "left"
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ],
+      "align": "left"
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "About this project",
+          "textSize": "heading-two"
+        }
+      ],
+      "align": "center"
+    },
+    {
+      "type": "heading-two",
+      "align": "left",
+      "children": [
+        {
+          "textSize": "heading-two",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "layout": [
+        3,
+        3
+      ],
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "What does it mean to play with another species? Can we communicate with other animals without speaking a shared language? And what might our encounters with them teach us about ourselves?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This project grew out of my research in both linguistic and non-linguistic form of communication, as well as my fascination with animal play and my experiences freediving with sea lions in La Ventana, Baja California Sur, Mexico, in May 2026. During these encounters, I was struck by how curious and playful the sea lions were, both with one another and with us. I was particularly intrigued by how their interest in us seemed to change when we submerged ourselves underwater. What was it about holding our breath, diving down and moving through the water that made us interesting to them?\n"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Our attempts to understand other animals have often centred on language and intelligence. From teaching dolphins to speak English to using artificial intelligence to decipher whale communication, we have long been fascinated by the possibility that other animals might possess abilities we once thought uniquely human. But what if we approached interspecies communication through something as familiar and ordinary as play?"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Using AVAnnotate, I have brought together archival recordings and underwater footage from my freediving excursions. Through a series of annotated videos, I invite you to look closely at how sea lions play with one another, interact with schools of fish and engage with human freedivers. "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Additionally, I have also curated a story of how we have come to think of intelligence as the essence of human, and how searching for intelligence, defined by symbolic reasoning and symbolic language has penetrated endeavours to find \"others like us\" in the universe. \n"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "My hope is that they encourage us to pay closer attention to the many ways we communicate through our bodies, movements and responses to one another, and to reconsider what we might already share with the other beings with whom we inhabit this world."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "image",
+              "url": "https://ia903100.us.archive.org/18/items/4-p-1-a-3958/4P1A3958.jpg",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "align": "left",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "Multi-species Play: Sea lion interactions in La Ventana, Mexico",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "multi-species-play-sea-lion-interactions-i--3",
+  "created_at": "2026-12-28T19:52:01.936Z",
+  "created_by": "fei-anthro",
+  "updated_at": "2026-12-28T19:52:01.936Z",
+  "updated_by": "fei-anthro"
+}
