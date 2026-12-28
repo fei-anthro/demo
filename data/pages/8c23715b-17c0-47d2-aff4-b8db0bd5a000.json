@@ -17,6 +17,31 @@
       ]
     },
     {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Fieldsite",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -112,7 +137,7 @@
               "type": "paragraph",
               "children": [
                 {
-                  "text": "This fieldsite is at the center of what development economists call the blue economy: the effort to generate sustainable growth and local livelihoods from ocean resources without depleting them, a framework now attached, with varying success, to places like this one."
+                  "text": ""
                 }
               ]
             },
@@ -167,6 +192,157 @@
       "children": [
         {
           "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "grid",
+      "layout": [
+        3,
+        3
+      ],
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "This fieldsite is at the center of what development economists call the blue economy: the effort to generate sustainable growth and local livelihoods from ocean resources without depleting them, a framework now attached, with varying success, to places like this one."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Traditionally, people in La Ventana have made their living as either "
+                },
+                {
+                  "text": "rancheros",
+                  "italic": true
+                },
+                {
+                  "text": " (ranchers) or "
+                },
+                {
+                  "text": "pescadores",
+                  "italic": true
+                },
+                {
+                  "text": " (fishermen). For generations, "
+                },
+                {
+                  "text": "fishing communities",
+                  "link": "Part 3 – The Ventana View"
+                },
+                {
+                  "text": " along the coast of Baja California Sur have depended on the abundance of marine life, harvesting everything from sharks and rays to sea turtles. "
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The"
+                },
+                {
+                  "type": "link",
+                  "url": "https://www.theventanaview.com/founding-of-la-ventana/el-sargentos-first-settlers-part-3/?utm_source=chatgpt.com",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "text": "demands of conservation and the needs of local livelihoods appeared to be in direct competition. Over the past few decades, Mexico has introduced "
+                },
+                {
+                  "text": "a series of conservation measures",
+                  "link": "Tortugas Marinas"
+                },
+                {
+                  "text": ", including a nationwide ban on sea turtle harvesting in 1990 and regulations governing shark and ray fisheries in 2007."
+                },
+                {
+                  "type": "link",
+                  "url": "https://www.profepa.gob.mx/innovaportal/v/1381/1/mx/tortugas_marinas.html?utm_source=chatgpt.com",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ]
+                },
+                {
+                  "text": " Alongside these changes, the growth of marine ecotourism has opened up alternative sources of income. Today, many fishermen work as boat captains and guides, taking visitors on ocean excursions to encounter marine wildlife. The intimate knowledge of the ocean, its currents, seasons and inhabitants, once essential to locating and catching these animals, has acquired a new purpose. The very animals that once sustained local livelihoods through their capture can now sustain them through their continued presence in the water."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Since the COVID-19 pandemic, marine wildlife encounters have grown in popularity, bringing new challenges as increasing numbers of visitors seek close encounters with animals in their natural habitats. Local stakeholders and communities are at the forefront of negotiating the ethics of these encountersDrawing on their intimate knowledge of marine life, they help establish and practise guidelines for respectful engagement, such as refraining from chasing animals, allowing them to approach on their own terms and withdrawing when they exhibit signs of avoidance. Central to these practices is the recognition that animals should have a say in whether an encounter takes place, how it unfolds and when it comes to an end."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "\n"
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -350,6 +526,46 @@
               "children": [
                 {
                   "text": "The relative safety of such environments offers abundant play. What particularly interested me at La Reina was the possibility of this playfulness extending beyond the boundaries of their own species. I found myself contemplating how play might emerge as a spontaneous form of interspecies communication."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "The filming that take place in this project are conducted under the principle of not pursuing animals, waiting for them to come to humans instead of the other way around."
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": ""
                 }
               ]
             },
@@ -769,15 +985,15 @@
       ]
     }
   ],
-  "title": " The field-site: Sea lion colony in La Ventana, Mexico, Baja",
+  "title": "Sea lion colony in La Ventana, Mexico, Baja",
   "autogenerate": {
     "enabled": false,
     "type": "custom"
   },
-  "slug": "the-field-site-sea-lion-colony-in-la-ventan",
+  "slug": "sea-lion-colony-in-la-ventana-mexico-baja",
   "created_at": "2026-11-07T00:12:09.021Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T20:41:01.936Z",
+  "updated_at": "2026-12-28T20:59:39.850Z",
   "updated_by": "fei-anthro",
   "parent": "32919d9b-35ea-4061-94a8-abaa7cbe905f"
 }
