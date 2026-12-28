@@ -1,5 +1,315 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Two female sea lions engage in play at the bottom of a small underwater canyon. They rotate together at considerable speed in a tumbling motion, maintaining tactile contact with their muzzles pressed against one another’s torsos. No biting is apparent at this stage. Both individuals appear to match one another’s energy and intensity."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Intraspecies play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Physical contact"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity matching"
+        }
+      ],
+      "uuid": "e922a0c6-77ad-48c7-a0aa-78a30a167a9b"
+    },
+    {
+      "start_time": 3,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The rotational movement slows, and the two sea lions momentarily break physical contact, creating a brief pause in the play sequence."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Disengagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity regulation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        }
+      ],
+      "uuid": "3f940693-8a07-495e-98ff-07586b580b60"
+    },
+    {
+      "start_time": 5,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The two sea lions resume swimming in circular trajectories around one another. Circular movement once again emerges as a recurring feature of sea lion play."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Circular movement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Movement synchronisation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        }
+      ],
+      "uuid": "9c0cda31-6c8c-4ec1-a233-22b89c73677a"
+    },
+    {
+      "start_time": 9,
+      "end_time": 10,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "One sea lion initiates a brief bite directed towards her playmate’s hind flippers, introducing a new element into the interaction and marking a transition from sustained bodily contact to play biting."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play initiation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Physical contact"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play escalation"
+        }
+      ],
+      "uuid": "ec0ab9d4-cc76-431a-a8ab-82cdb9f2ae3c"
+    },
+    {
+      "start_time": 11,
+      "end_time": 15,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Both sea lions attempt to bite one another’s hind flippers. The behaviour becomes increasingly reciprocal, with each individual simultaneously pursuing and evading her playmate."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Intensity matching"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Role reversal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        }
+      ],
+      "uuid": "75c0f84a-e0d2-483e-8987-78379713c0a0"
+    },
+    {
+      "start_time": 16,
+      "end_time": 19,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The darker-coloured sea lion successfully latches onto her playmate’s hind flippers, maintaining her grip as the two continue moving together."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Physical contact"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        }
+      ],
+      "uuid": "1200460f-50fe-4d09-91b0-da4e1ecb29ef"
+    },
+    {
+      "start_time": 19,
+      "end_time": 22,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The lighter-coloured sea lion attempts to reciprocate by biting her partner’s hind flippers. The darker individual, however, maintains her grip, creating a temporary asymmetry in the dynamics of play."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play asymmetry"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        }
+      ],
+      "uuid": "8678e3c2-527a-4c5e-9c7b-cb50baf4b4d7"
+    },
+    {
+      "start_time": 23,
+      "end_time": 26,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The lighter-coloured sea lion successfully latches onto her playmate’s hind flippers, prompting the darker individual to release her grip. The ensuing role reversal gives the interaction the appearance of a mutually understood game in which each participant attempts to secure a hold on the other’s hind flippers while avoiding being caught herself. The apparent emergence of a shared set of rules invites consideration of the metacommunicative dimensions of animal play."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Role reversal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Metacommunication"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Negotiation of play boundaries"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Game-like behaviour"
+        }
+      ],
+      "uuid": "d85e8a51-31b9-4fd4-a321-9470a3d4f60f"
+    },
+    {
+      "start_time": 26,
+      "end_time": 31,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The two sea lions continue their reciprocal flipper-biting game. The filmmaker, freediving, heads back to the surface to breathe."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Reciprocal play"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play biting"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Play continuation"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Breathing behaviour"
+        }
+      ],
+      "uuid": "a7bf563f-c271-46e9-a5ad-c9f6828b4cac"
+    }
+  ],
   "set": "Default",
   "event_id": "8d9b84ab-062c-4998-9488-07f081481e45",
   "source_id": "3c13c0d1-df00-4886-a828-b60acc25418e"
