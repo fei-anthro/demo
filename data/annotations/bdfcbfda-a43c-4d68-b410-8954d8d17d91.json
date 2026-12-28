@@ -44,6 +44,51 @@
         }
       ],
       "uuid": "d0bd6c93-842e-4bcd-9ef5-36fb84b4013d"
+    },
+    {
+      "start_time": 0,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "I filmed this encounter while fully immersed, holding my breath. The sea lion approaches me, bringing her muzzle into close proximity to the camera, seemingly curious about my presence, before ascending to the surface to breathe."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Human–animal interaction"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Exploratory behaviour"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Spatial proximity"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Attention and engagement"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Animal agency"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Immersion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Breathing behaviour"
+        }
+      ],
+      "uuid": "d25e3710-5ac4-4c6d-b7a3-f45e3a25c956"
     }
   ],
   "set": "Default",
