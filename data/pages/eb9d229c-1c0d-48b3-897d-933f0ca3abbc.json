@@ -31,8 +31,26 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Previously, we have discussed play as a form of \"meta-communication\" (Bateson, ). Here we are situating play as a form of multi-species communication. ",
-          "textSize": "small"
+          "text": "Previously, we explored play as a form of "
+        },
+        {
+          "text": "metacommunication",
+          "italic": true
+        },
+        {
+          "text": " (Bateson, 1955), and the criteria of play ("
+        },
+        {
+          "type": "link",
+          "url": "javascript:;",
+          "children": [
+            {
+              "text": "Burghardt, 2005)"
+            }
+          ]
+        },
+        {
+          "text": ": not fully functional; spontaneous and voluntary; pleasurable and rewarding but not because of food; there is a \"serious version\" of the movement that is different from the playful movement observed; repetition with variation; animal is relaxed and not under stress. "
         }
       ]
     },
@@ -40,7 +58,6 @@
       "type": "paragraph",
       "children": [
         {
-          "textSize": "small",
           "text": ""
         }
       ]
@@ -49,8 +66,7 @@
       "type": "paragraph",
       "children": [
         {
-          "textSize": "small",
-          "text": "We are analysing three forms of play that we documented: sea lion playing with other sea lions, and sea lion playing with other species, schools of fish and human divers."
+          "text": "Here we are presenting and analysing three forms of play that we documented: sea lion playing with other sea lions, and sea lion playing with other species, schools of fish and human divers."
         }
       ]
     },
@@ -59,6 +75,22 @@
       "children": [
         {
           "textSize": "heading-one",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "horizontal-separator",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -82,6 +114,6 @@
   "slug": "annotating-play",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T10:18:27.526Z",
+  "updated_at": "2026-12-28T11:54:40.762Z",
   "updated_by": "fei-anthro"
 }
