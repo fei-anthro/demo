@@ -1,13 +1,44 @@
 {
-  "content": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "uuid": "1ddf78a4-ae70-44c3-9fc1-ddc9ab20b7a2",
+      "includes": [
+        "media",
+        "annotations",
+        "description"
+      ],
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
   "created_at": "2026-11-09T22:50:53.782Z",
   "created_by": "fei-anthro",
   "title": "John Lily's NASA funded dolphin language experiment",
   "slug": "john-lilys-nasa-funded-dolphin-language-expe",
-  "updated_at": "2026-11-09T22:50:53.782Z",
+  "updated_at": "2026-12-29T12:26:40.577Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
-    "enabled": true,
+    "enabled": false,
     "type": "event",
     "type_id": "1ddf78a4-ae70-44c3-9fc1-ddc9ab20b7a2"
   }
