@@ -14,7 +14,7 @@
       "children": [
         {
           "textSize": "heading-one",
-          "text": "Framework of play in sea lions "
+          "text": "Framework of Play in Sea Lions "
         }
       ]
     },
@@ -99,7 +99,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Sea lion to sea lion play ",
+          "text": "Sea Lion to Sea Lion Play ",
           "textSize": "heading-two"
         }
       ]
@@ -523,7 +523,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "."
+          "text": ""
         }
       ]
     },
@@ -618,15 +618,15 @@
       ]
     }
   ],
-  "title": "Annotating play",
+  "title": "Annotating Play",
   "autogenerate": {
     "enabled": false,
     "type": "custom"
   },
-  "slug": "annotating-play",
+  "slug": "annotating-play-2",
   "created_at": "2026-12-28T10:18:27.526Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T21:29:35.687Z",
+  "updated_at": "2026-12-29T16:47:32.897Z",
   "updated_by": "fei-anthro",
   "parent": "32919d9b-35ea-4061-94a8-abaa7cbe905f"
 }
