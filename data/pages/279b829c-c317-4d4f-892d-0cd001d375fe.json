@@ -1,13 +1,44 @@
 {
-  "content": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "uuid": "0a65986b-293d-4d8f-a1ab-337e4319b8e7",
+      "includes": [
+        "media",
+        "annotations",
+        "description"
+      ],
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
   "created_at": "2026-11-06T21:36:13.009Z",
   "created_by": "fei-anthro",
   "title": "Play in animals ",
   "slug": "play-in-animals",
-  "updated_at": "2026-11-06T21:36:13.009Z",
+  "updated_at": "2026-12-29T12:32:49.609Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
-    "enabled": true,
+    "enabled": false,
     "type": "event",
     "type_id": "0a65986b-293d-4d8f-a1ab-337e4319b8e7"
   }
