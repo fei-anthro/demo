@@ -1,13 +1,44 @@
 {
-  "content": [],
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "event",
+      "uuid": "098c7f37-b2bd-4b12-9d01-94dd8260886e",
+      "includes": [
+        "media",
+        "annotations",
+        "description"
+      ],
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
   "created_at": "2026-12-28T19:33:32.506Z",
   "created_by": "fei-anthro",
   "title": "Sea lions (not) reacting to snorkeler",
   "slug": "sea-lions-not-reacting-to-snorkeler",
-  "updated_at": "2026-12-28T19:33:32.506Z",
+  "updated_at": "2026-12-29T12:26:13.352Z",
   "updated_by": "fei-anthro",
   "autogenerate": {
-    "enabled": true,
+    "enabled": false,
     "type": "event",
     "type_id": "098c7f37-b2bd-4b12-9d01-94dd8260886e"
   }
