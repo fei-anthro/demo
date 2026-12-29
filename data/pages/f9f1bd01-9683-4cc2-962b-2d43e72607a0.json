@@ -46,15 +46,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "As discussed in the previous page, how we categorize the world tells us as much about our own categorical systems as it does about the world itself. Among the species that share this planet with us, ocean mammals have been particularly associated with “playfulness.” Play, in this sense, is one of the many ways "
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "cetaceans especially come to be read as “more-like-us”, compared to other species. "
+          "text": "How we categorize the world tells us as much about our own categorical systems as it does about the world itself. Among the species that share this planet with us, ocean mammals have been particularly associated with “playfulness.” Play, in this sense, is one of the many ways cetaceans especially come to be read as “more-like-us”, compared to other species. "
         }
       ]
     },
@@ -70,7 +62,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "When we look for animals that seem like us, two groups keep surfacing: primates and cetaceans. Primates hold that likeness through evolutionary genealogy. Chimpanzees and bonobos are our closest living relatives, sharing a common ancestor with humans roughly six to seven million years ago and some 98–99% of our DNA. Cetaceans hold it differently, through behaviour and affect rather than ancestry: they are known for being emotionally intelligent, highly social creatures who form tight family units and durable bonds, and who seem, watching them, to be having something like fun."
+          "text": "When we look for animals that seem like us, two groups keep surfacing: primates and cetaceans. To put it in simplistic terms, primates are seen as similar to us through evolutionary genealogy. Chimpanzees and bonobos are our closest living relatives, sharing a common ancestor with humans roughly six to seven million years ago and some 98–99% of our DNA. Cetaceans hold it differently, through behaviour and affect rather than ancestry: they are known for being emotionally intelligent, highly social creatures who form tight family units and durable bonds, and who seem, watching them, to be having something like fun."
         }
       ]
     },
@@ -446,15 +438,15 @@
       ]
     }
   ],
-  "title": "Finding \"play\" in the ocean",
+  "title": "Finding \"Play\" in the Ocean",
   "autogenerate": {
     "enabled": false,
     "type": "custom"
   },
-  "slug": "finding-play-in-the-ocean",
+  "slug": "finding-play-in-the-ocean-2",
   "created_at": "2026-11-03T19:22:35.289Z",
   "created_by": "fei-anthro",
-  "updated_at": "2026-12-28T21:30:56.513Z",
+  "updated_at": "2026-12-29T16:50:37.855Z",
   "updated_by": "fei-anthro",
   "parent": "32919d9b-35ea-4061-94a8-abaa7cbe905f"
 }
